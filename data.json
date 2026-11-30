@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T04:41:37.183Z",
+  "lastUpdated": "2026-11-30T04:41:59.085Z",
   "orders": [
     {
       "orderId": "453",
@@ -59744,8 +59744,8 @@
     {
       "orderId": "9195",
       "shopifyRef": "#10484 - BODEGA (1/2)",
-      "carrier": "-",
-      "tracking": "-",
+      "carrier": "Dir Couriers",
+      "tracking": "61714872",
       "date": "2026-11-30",
       "dispatched": "30 Nov 2026 11:57 am",
       "destination": "Rays Wellness | Specialty Wellness & Lifestyle Pharmacy - FORTITUDE VALLEY QLD",

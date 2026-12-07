@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T04:20:09.806Z",
+  "lastUpdated": "2026-12-07T04:20:33.084Z",
   "orders": [
     {
       "orderId": "453",
@@ -62024,8 +62024,8 @@
     {
       "orderId": "9427",
       "shopifyRef": "#10617 - HOWDY",
-      "carrier": "-",
-      "tracking": "-",
+      "carrier": "Dir Couriers",
+      "tracking": "62195377",
       "date": "2026-12-07",
       "dispatched": "07 Dec 2026 08:38 am",
       "destination": "Chemist Warehouse Crestmead - CRESTMEAD QLD",

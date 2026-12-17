@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T04:56:10.859Z",
+  "lastUpdated": "2026-12-17T04:36:37.904Z",
   "orders": [
     {
       "orderId": "453",
@@ -65239,7 +65239,7 @@
       "date": "",
       "dispatched": "",
       "destination": "Fencehouse Medical Enterprises Pty Ltd Formerly Jhgh Medical Enterprises - GLEN IRIS VIC",
-      "status": "Awaiting Stock"
+      "status": "Awaiting Pick and Pack"
     },
     {
       "orderId": "9756",
@@ -65349,7 +65349,7 @@
       "date": "",
       "dispatched": "",
       "destination": "Ace Pharmacy Warner - WARNER QLD",
-      "status": "Awaiting Stock"
+      "status": "Awaiting Pick and Pack"
     },
     {
       "orderId": "9767",
@@ -65519,7 +65519,347 @@
       "date": "",
       "dispatched": "",
       "destination": "Keperra Chempro Chemist - KEPERRA QLD",
-      "status": "Awaiting Stock"
+      "status": "Awaiting Pick and Pack"
+    },
+    {
+      "orderId": "9784",
+      "shopifyRef": "#10827 - BODEGA",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110162",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 07:23 am",
+      "destination": "Terrywhite Chemmart Innisfail - INNISFAIL QLD",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9785",
+      "shopifyRef": "#10828 - BODEGA",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110163",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 07:37 am",
+      "destination": "Greenease Dispensaries Capalaba - CAPALABA QLD",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9786",
+      "shopifyRef": "#10828 - SEC",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "",
+      "dispatched": "",
+      "destination": "Greenease Dispensaries Capalaba - CAPALABA QLD",
+      "status": "Awaiting Pick and Pack"
+    },
+    {
+      "orderId": "9787",
+      "shopifyRef": "#10829 - SEC",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110164",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 07:45 am",
+      "destination": "Cann Life Dispensary - FITZROY VIC",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9788",
+      "shopifyRef": "#10830 - HOWDY",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110172",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 08:09 am",
+      "destination": "Rays Wellness Melbourne | Specialty Wellness & Lifestyle Pharmacy - SOUTH MELBOURNE VIC",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9789",
+      "shopifyRef": "#10830 - AHO",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 08:11 am",
+      "destination": "Rays Wellness Melbourne | Specialty Wellness & Lifestyle Pharmacy - SOUTH MELBOURNE VIC",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9790",
+      "shopifyRef": "#10831 - BODEGA",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110166",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 08:03 am",
+      "destination": "Surfers Paradise Chempro Chemist - SURFERS PARADISE QLD",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9791",
+      "shopifyRef": "#10831 - SEC",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "",
+      "dispatched": "",
+      "destination": "Surfers Paradise Chempro Chemist - SURFERS PARADISE QLD",
+      "status": "Awaiting Pick and Pack"
+    },
+    {
+      "orderId": "9792",
+      "shopifyRef": "#10832 - DANKRUPT",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 08:34 am",
+      "destination": "Releaf St Kilda Clinic & Dispensary - ST KILDA VIC",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9793",
+      "shopifyRef": "#10832 - BODEGA",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110183",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 08:34 am",
+      "destination": "Releaf St Kilda Clinic & Dispensary - ST KILDA VIC",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9794",
+      "shopifyRef": "#10833 - SEC",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 08:33 am",
+      "destination": "United Chemists Mount Louisa - MOUNT LOUISA QLD",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9795",
+      "shopifyRef": "#10833 - BODEGA",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110179",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 08:35 am",
+      "destination": "United Chemists Mount Louisa - MOUNT LOUISA QLD",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9796",
+      "shopifyRef": "#10834 - SEC",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110250",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 09:18 am",
+      "destination": "Revesby North Pharmacy - REVESBY NSW",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9797",
+      "shopifyRef": "#10835 - SEC",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 09:28 am",
+      "destination": "Healthwise Pharmacy Rockdale - ROCKDALE NSW",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9798",
+      "shopifyRef": "#10835 - BODEGA",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110273",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 09:29 am",
+      "destination": "Healthwise Pharmacy Rockdale - ROCKDALE NSW",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9799",
+      "shopifyRef": "#10836 - SEC",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110259",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 09:24 am",
+      "destination": "Eumundi Village Pharmacy - EUMUNDI QLD",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9800",
+      "shopifyRef": "#10837 - SEC",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110267",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 09:25 am",
+      "destination": "Direct Chemist Outlet Marian - MARIAN QLD",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9801",
+      "shopifyRef": "#10838 - BODEGA",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110427",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 11:07 am",
+      "destination": "Chemist Warehouse Sunnybank Plaza - SUNNYBANK QLD",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9802",
+      "shopifyRef": "#10838 - HOWDY",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 11:13 am",
+      "destination": "Chemist Warehouse Sunnybank Plaza - SUNNYBANK QLD",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9803",
+      "shopifyRef": "#10838 - SEC",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "",
+      "dispatched": "",
+      "destination": "Chemist Warehouse Sunnybank Plaza - SUNNYBANK QLD",
+      "status": "Awaiting Pick and Pack"
+    },
+    {
+      "orderId": "9804",
+      "shopifyRef": "#10839 - SEC",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 11:47 am",
+      "destination": "Pine Dispensary - TOOWOOMBA CITY QLD",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9805",
+      "shopifyRef": "#10839 - BODEGA",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110496",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 11:59 am",
+      "destination": "Pine Dispensary - TOOWOOMBA CITY QLD",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9806",
+      "shopifyRef": "#10839 - HOWDY",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 11:56 am",
+      "destination": "Pine Dispensary - TOOWOOMBA CITY QLD",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9807",
+      "shopifyRef": "#10840 - SEC",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 12:00 pm",
+      "destination": "Good Value Chemist - BLACKTOWN NSW",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9808",
+      "shopifyRef": "#10840 - BODEGA (1/2)",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110495",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 12:00 pm",
+      "destination": "Good Value Chemist - BLACKTOWN NSW",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9809",
+      "shopifyRef": "#10840 - BODEGA (2/2)",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "",
+      "dispatched": "",
+      "destination": "Good Value Chemist - BLACKTOWN NSW",
+      "status": "Awaiting Pick and Pack"
+    },
+    {
+      "orderId": "9810",
+      "shopifyRef": "#10841 - SEC",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "",
+      "dispatched": "",
+      "destination": "Bloomers Pharmacy Chatswood- Plant-based Dispensary - CHATSWOOD NSW",
+      "status": "Awaiting Pick and Pack"
+    },
+    {
+      "orderId": "9811",
+      "shopifyRef": "#10842 - HOWDY",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 12:41 pm",
+      "destination": "Stanmore Station Pharmacy - STANMORE NSW",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9812",
+      "shopifyRef": "#10842 - DANKRUPT",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 12:42 pm",
+      "destination": "Stanmore Station Pharmacy - STANMORE NSW",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9813",
+      "shopifyRef": "#10842 - SEC (2/2)",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "",
+      "dispatched": "",
+      "destination": "Stanmore Station Pharmacy - STANMORE NSW",
+      "status": "Awaiting Pick and Pack"
+    },
+    {
+      "orderId": "9814",
+      "shopifyRef": "#10842 - BODEGA (1/2)",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110569",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 12:41 pm",
+      "destination": "Stanmore Station Pharmacy - STANMORE NSW",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9815",
+      "shopifyRef": "#10843 - SEC",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110567",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 12:36 pm",
+      "destination": "Chemist Warehouse Crestmead - CRESTMEAD QLD",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9816",
+      "shopifyRef": "#10843 - BODEGA",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 12:37 pm",
+      "destination": "Chemist Warehouse Crestmead - CRESTMEAD QLD",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "9818",
+      "shopifyRef": "#10844 - BODEGA",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "",
+      "dispatched": "",
+      "destination": "Capital Chemist University Of Canberra - BRUCE ACT",
+      "status": "Awaiting Pick and Pack"
     }
   ]
 }

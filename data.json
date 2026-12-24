@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T05:34:27.545Z",
+  "lastUpdated": "2026-12-24T02:14:30.543Z",
   "orders": [
     {
       "orderId": "453",
@@ -67504,12 +67504,12 @@
     {
       "orderId": "9986",
       "shopifyRef": "#10936 - (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50113312",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 10:45 am",
       "destination": "Wellness Pharmacy Allenby Gardens - ALLENBY GARDENS SA",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9987",
@@ -67656,10 +67656,10 @@
       "shopifyRef": "#10945 - Howdy",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 10:43 am",
       "destination": "Chemist Warehouse Bentley Village Sc - BENTLEY PARK QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "10003",
@@ -67724,12 +67724,12 @@
     {
       "orderId": "10009",
       "shopifyRef": "#10946 - HOWDY (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50113308",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 10:40 am",
       "destination": "Keperra Chempro Chemist - KEPERRA QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "10010",
@@ -67766,10 +67766,10 @@
       "shopifyRef": "#10950 - HOWDY",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 10:39 am",
       "destination": "Terrywhite Chemmart Sorell - SORELL TAS",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "10014",
@@ -67794,8 +67794,8 @@
     {
       "orderId": "10016",
       "shopifyRef": "#10952 - BODEGA",
-      "carrier": "-",
-      "tracking": "-",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50113167",
       "date": "2026-12-23",
       "dispatched": "23 Dec 2026 02:37 pm",
       "destination": "Wholelife Pharmacy And Healthfoods Barr St - EARLVILLE QLD",
@@ -67806,30 +67806,90 @@
       "shopifyRef": "#10952 - HOWDY",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 10:31 am",
       "destination": "Wholelife Pharmacy And Healthfoods Barr St - EARLVILLE QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "10018",
       "shopifyRef": "#10953 - HOWDY",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 10:23 am",
       "destination": "Priceline Pharmacy Ulverstone - ULVERSTONE TAS",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "10019",
       "shopifyRef": "#10954 - HOWDY",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 10:16 am",
       "destination": "Southside Chempro Chemist - SOUTH LISMORE NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "10020",
+      "shopifyRef": "#10955 - HOWDY (1/2)",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 10:10 am",
+      "destination": "Chemist Warehouse Upper Queen Street Brisbane - BRISBANE CITY QLD",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "10021",
+      "shopifyRef": "#10955 -  HOWDY (2/2)",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 10:09 am",
+      "destination": "Chemist Warehouse Upper Queen Street Brisbane - BRISBANE CITY QLD",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "10022",
+      "shopifyRef": "#10956 - HOWDY",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 09:39 am",
+      "destination": "Terrywhite Chemmart Smithton - SMITHTON TAS",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "10023",
+      "shopifyRef": "#10957 - SEC",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50113326",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 11:10 am",
+      "destination": "Basgers Pharmacy - NORTH BONDI NSW",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "10024",
+      "shopifyRef": "#10958 - SEC",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 09:35 am",
+      "destination": "Terrywhite Chemmart Steele Street - DEVONPORT TAS",
+      "status": "Dispatched"
+    },
+    {
+      "orderId": "10025",
+      "shopifyRef": "#10959 - HOWDY",
+      "carrier": "-",
+      "tracking": "-",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 11:37 am",
+      "destination": "Boronia Community Pharmacy - BORONIA VIC",
+      "status": "Dispatched"
     }
   ]
 }

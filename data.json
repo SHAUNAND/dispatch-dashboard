@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T02:14:30.543Z",
+  "lastUpdated": "2026-12-24T02:14:59.866Z",
   "orders": [
     {
       "orderId": "453",
@@ -52014,12 +52014,12 @@
     {
       "orderId": "8411",
       "shopifyRef": "#10006 - BODEGA ESSENTIALS BACK ORDER",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50099349",
+      "date": "2026-11-23",
+      "dispatched": "23 Nov 2026 02:54 pm",
       "destination": "Capital Chemist Southlands - MAWSON ACT",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "8412",
@@ -55324,12 +55324,12 @@
     {
       "orderId": "8747",
       "shopifyRef": "#10212 - BODEGA",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50104810",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:16 pm",
       "destination": "Highland Chempro Chemist - HIGHLAND PARK QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "8748",
@@ -56036,10 +56036,10 @@
       "shopifyRef": "#10268 - BODEGA (2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:50 pm",
       "destination": "Rays Wellness | Specialty Wellness & Lifestyle Pharmacy - FORTITUDE VALLEY QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "8820",
@@ -56673,13 +56673,13 @@
     },
     {
       "orderId": "8883",
-      "shopifyRef": "#10299 - BODEGA",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "shopifyRef": "#10299 - BODEGA (1/2)",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50103108",
+      "date": "2026-12-02",
+      "dispatched": "02 Dec 2026 08:53 am",
       "destination": "Direct Chemist Outlet Strathpine - STRATHPINE QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "8884",
@@ -57044,12 +57044,12 @@
     {
       "orderId": "8922",
       "shopifyRef": "#10317 - BODEGA(2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50104798",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:03 pm",
       "destination": "Cambridge Compounding - FOOTSCRAY VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "8923",
@@ -57334,12 +57334,12 @@
     {
       "orderId": "8952",
       "shopifyRef": "#10332 - BODEGA(2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50104797",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 01:58 pm",
       "destination": "Fencehouse Medical Enterprises Pty Ltd Formerly Jhgh Medical Enterprises - GLEN IRIS VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "8953",
@@ -57564,12 +57564,12 @@
     {
       "orderId": "8975",
       "shopifyRef": "#10315 - BODEGA Replacement",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50101021",
+      "date": "2026-11-27",
+      "dispatched": "27 Nov 2026 09:36 am",
       "destination": "Basgers Pharmacy - NORTH BONDI NSW",
-      "status": "Draft"
+      "status": "Dispatched"
     },
     {
       "orderId": "8976",
@@ -57614,12 +57614,12 @@
     {
       "orderId": "8980",
       "shopifyRef": "#10348 - BODEGA",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50104836",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:33 pm",
       "destination": "Rays Wellness Melbourne - SOUTH MELBOURNE VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "8981",
@@ -57644,12 +57644,12 @@
     {
       "orderId": "8983",
       "shopifyRef": "#10350 - BODEGA (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50104802",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:09 pm",
       "destination": "Terrywhite Chemmart Carina Day & Night Pharmacy - CARINA QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "8984",
@@ -57816,10 +57816,10 @@
       "shopifyRef": "#10362 - BODEGA(2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:32 pm",
       "destination": "Chemist Warehouse Crestmead - CRESTMEAD QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9001",
@@ -57996,10 +57996,10 @@
       "shopifyRef": "#10372 - BODEGA (2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:32 pm",
       "destination": "Rays Wellness Melbourne - SOUTH MELBOURNE VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9019",
@@ -58054,12 +58054,12 @@
     {
       "orderId": "9024",
       "shopifyRef": "#10376 - BODEGA (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50104828",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:25 pm",
       "destination": "Tablelands Discount Drug Store - ATHERTON QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9025",
@@ -58166,10 +58166,10 @@
       "shopifyRef": "#10378 - BODEGA (2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:51 pm",
       "destination": "Rays Wellness | Specialty Wellness & Lifestyle Pharmacy - FORTITUDE VALLEY QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9036",
@@ -58184,12 +58184,12 @@
     {
       "orderId": "9037",
       "shopifyRef": "#10379 - BODEGA",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50104844",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:47 pm",
       "destination": "The Saint Dispensary & Compounding Pharmacy - ST KILDA VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9038",
@@ -58334,12 +58334,12 @@
     {
       "orderId": "9052",
       "shopifyRef": "#10387 - HOWDY",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50103117",
+      "date": "2026-12-02",
+      "dispatched": "02 Dec 2026 08:57 am",
       "destination": "Broadbeach Waters Pharmacy - BROADBEACH WATERS QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9053",
@@ -58354,22 +58354,22 @@
     {
       "orderId": "9054",
       "shopifyRef": "#10393 - HOWDY (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50103130",
+      "date": "2026-12-02",
+      "dispatched": "02 Dec 2026 09:08 am",
       "destination": "Southside Chempro Chemist - SOUTH LISMORE NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9055",
       "shopifyRef": "#10393 - BODEGA",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50104848",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:50 pm",
       "destination": "Southside Chempro Chemist - SOUTH LISMORE NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9056",
@@ -58414,12 +58414,12 @@
     {
       "orderId": "9060",
       "shopifyRef": "#10397 - HOWDY (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50103118",
+      "date": "2026-12-02",
+      "dispatched": "02 Dec 2026 08:56 am",
       "destination": "Wholelife Pharmacy And Healthfoods Pease St - MANOORA QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9061",
@@ -58584,12 +58584,12 @@
     {
       "orderId": "9078",
       "shopifyRef": "#10408 - HOWDY (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50103134",
+      "date": "2026-12-02",
+      "dispatched": "02 Dec 2026 09:15 am",
       "destination": "Frankston Compounding Pharmacy - FRANKSTON VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9079",
@@ -58646,10 +58646,10 @@
       "shopifyRef": "#10411 - HOWDY (2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-02",
+      "dispatched": "02 Dec 2026 08:11 am",
       "destination": "Fencehouse Medical Enterprises Pty Ltd Formerly Jhgh Medical Enterprises - GLEN IRIS VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9085",
@@ -59004,12 +59004,12 @@
     {
       "orderId": "9120",
       "shopifyRef": "#10433 - BODEGA(2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50104811",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:22 pm",
       "destination": "Amcal Pharmacy Aspley - ASPLEY QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9121",
@@ -59214,12 +59214,12 @@
     {
       "orderId": "9142",
       "shopifyRef": "#10451 - BODEGA",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50104812",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:21 pm",
       "destination": "Wakeley Pharmacy - WAKELEY NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9143",
@@ -59236,10 +59236,10 @@
       "shopifyRef": "#10452 - HOWDY (2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-02",
+      "dispatched": "02 Dec 2026 09:02 am",
       "destination": "Plant Pharm - MALAGA WA",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9145",
@@ -59264,12 +59264,12 @@
     {
       "orderId": "9147",
       "shopifyRef": "#10453 - HOWDY(2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50103095",
+      "date": "2026-12-02",
+      "dispatched": "02 Dec 2026 08:41 am",
       "destination": "Amcal+ Pharmacy Emu Plains - EMU PLAINS NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9148",
@@ -59294,12 +59294,12 @@
     {
       "orderId": "9150",
       "shopifyRef": "#10456 - HOWDY",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50103160",
+      "date": "2026-12-02",
+      "dispatched": "02 Dec 2026 09:34 am",
       "destination": "Rays Wellness | Specialty Wellness & Lifestyle Pharmacy - FORTITUDE VALLEY QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9151",
@@ -59344,12 +59344,12 @@
     {
       "orderId": "9155",
       "shopifyRef": "#10458 - HOWDY",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50103166",
+      "date": "2026-12-02",
+      "dispatched": "02 Dec 2026 09:38 am",
       "destination": "Rays Wellness Melbourne | Specialty Wellness & Lifestyle Pharmacy - SOUTH MELBOURNE VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9156",
@@ -59404,12 +59404,12 @@
     {
       "orderId": "9161",
       "shopifyRef": "#10462 - HOWDY (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50103167",
+      "date": "2026-12-02",
+      "dispatched": "02 Dec 2026 09:42 am",
       "destination": "Chemist Warehouse Crestmead - CRESTMEAD QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9162",
@@ -59524,12 +59524,12 @@
     {
       "orderId": "9173",
       "shopifyRef": "#10471 - BODEGA (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50104839",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:43 pm",
       "destination": "Wholelife Pharmacy And Healthfoods Pease St - MANOORA QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9174",
@@ -59594,12 +59594,12 @@
     {
       "orderId": "9180",
       "shopifyRef": "#10475 - HOWDY (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50103163",
+      "date": "2026-12-02",
+      "dispatched": "02 Dec 2026 09:34 am",
       "destination": "Ace Pharmacy Bowen Hills - BOWEN HILLS QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9181",
@@ -59614,12 +59614,12 @@
     {
       "orderId": "9182",
       "shopifyRef": "#10477 - HOWDY (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50103141",
+      "date": "2026-12-02",
+      "dispatched": "02 Dec 2026 09:31 am",
       "destination": "Chemist Warehouse Upper Queen Street Brisbane - BRISBANE CITY QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9183",
@@ -59694,22 +59694,22 @@
     {
       "orderId": "9190",
       "shopifyRef": "#10480 - BODEGA (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50104846",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:53 pm",
       "destination": "Cannabloom Specialty Dispensary - PASCOE VALE SOUTH VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9191",
       "shopifyRef": "#10480 - HOWDY (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50103138",
+      "date": "2026-12-02",
+      "dispatched": "02 Dec 2026 09:21 am",
       "destination": "Cannabloom Specialty Dispensary - PASCOE VALE SOUTH VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9192",
@@ -59764,12 +59764,12 @@
     {
       "orderId": "9197",
       "shopifyRef": "#10484 - BODEGA (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50104841",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:51 pm",
       "destination": "Rays Wellness | Specialty Wellness & Lifestyle Pharmacy - FORTITUDE VALLEY QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9198",
@@ -59796,20 +59796,20 @@
       "shopifyRef": "#10485 - HOWDY (2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-02",
+      "dispatched": "02 Dec 2026 08:59 am",
       "destination": "Wholelife Pharmacy And Healthfoods Pease St - MANOORA QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9201",
       "shopifyRef": "#10485 - BODEGA (2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:43 pm",
       "destination": "Wholelife Pharmacy And Healthfoods Pease St - MANOORA QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9202",
@@ -59974,22 +59974,22 @@
     {
       "orderId": "9218",
       "shopifyRef": "#10488 - HOWDY (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50103094",
+      "date": "2026-12-02",
+      "dispatched": "02 Dec 2026 08:41 am",
       "destination": "Stanmore Station Pharmacy - STANMORE NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9219",
       "shopifyRef": "#10488 - BODEGA (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50104842",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:55 pm",
       "destination": "Stanmore Station Pharmacy - STANMORE NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9220",
@@ -60054,12 +60054,12 @@
     {
       "orderId": "9226",
       "shopifyRef": "#10492 - BODEGA (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50104845",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:44 pm",
       "destination": "Florae Dispensary - PARRAMATTA NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9227",
@@ -60436,16 +60436,16 @@
       "shopifyRef": "#10519 - BODEGA",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:34 pm",
       "destination": "Chemist Warehouse Jindalee Home Shopping Centre - JINDALEE QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9266",
       "shopifyRef": "#10519 - SEC",
-      "carrier": "Dir Couriers",
-      "tracking": "62203196",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50102427",
       "date": "2026-12-01",
       "dispatched": "01 Dec 2026 11:20 am",
       "destination": "Chemist Warehouse Jindalee Home Shopping Centre - JINDALEE QLD",
@@ -60524,12 +60524,12 @@
     {
       "orderId": "9274",
       "shopifyRef": "#10523 - BODEGA (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50104850",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 03:05 pm",
       "destination": "Fencehouse Medical Enterprises Pty Ltd Formerly Jhgh Medical Enterprises - GLEN IRIS VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9275",
@@ -60606,10 +60606,10 @@
       "shopifyRef": "#10299 - BODEGA (2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:38 pm",
       "destination": "Direct Chemist Outlet Strathpine - STRATHPINE QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9284",
@@ -60656,10 +60656,10 @@
       "shopifyRef": "#10530 - BODEGA (2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:36 pm",
       "destination": "Chemist Warehouse Sunnybank Plaza - SUNNYBANK QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9289",
@@ -61184,8 +61184,8 @@
     {
       "orderId": "9341",
       "shopifyRef": "#10559 - BODEGA (1/2)",
-      "carrier": "Dir Couriers",
-      "tracking": "62203969",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50103628",
       "date": "2026-12-02",
       "dispatched": "02 Dec 2026 02:36 pm",
       "destination": "Essence Dispensary - CARINA QLD",
@@ -61206,10 +61206,10 @@
       "shopifyRef": "#10559 - BODEGA (2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-04",
+      "dispatched": "04 Dec 2026 02:40 pm",
       "destination": "Essence Dispensary - CARINA QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9344",
@@ -62744,12 +62744,12 @@
     {
       "orderId": "9502",
       "shopifyRef": "INV-10587",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110376",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 10:39 am",
       "destination": "Ace Pharmacy Warner - WARNER QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9503",
@@ -63054,12 +63054,12 @@
     {
       "orderId": "9533",
       "shopifyRef": "SCON-851731",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50108138",
+      "date": "2026-12-11",
+      "dispatched": "11 Dec 2026 02:06 pm",
       "destination": "Montu Minchinbury - MINCHINBURY NSW",
-      "status": "Awaiting Pick and Pack"
+      "status": "Dispatched"
     },
     {
       "orderId": "9534",
@@ -63246,20 +63246,20 @@
       "shopifyRef": "#10691 - SEC (2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 04:02 pm",
       "destination": "Cann Life Dispensary - FITZROY VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9554",
       "shopifyRef": "#10692 - SEC",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110812",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 03:26 pm",
       "destination": "Revesby North Pharmacy - REVESBY NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9555",
@@ -63324,12 +63324,12 @@
     {
       "orderId": "9561",
       "shopifyRef": "#10698 - SEC (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110810",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 03:21 pm",
       "destination": "Medwest Medical Dispensary - WESTMINSTER WA",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9562",
@@ -63454,12 +63454,12 @@
     {
       "orderId": "9574",
       "shopifyRef": "#10706 - SEC (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110857",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 03:46 pm",
       "destination": "Rays Wellness Melbourne - SOUTH MELBOURNE VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9575",
@@ -63514,12 +63514,12 @@
     {
       "orderId": "9580",
       "shopifyRef": "#10708 - SEC (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110807",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 03:12 pm",
       "destination": "Chullora Pharmacy - GREENACRE NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9581",
@@ -63534,12 +63534,12 @@
     {
       "orderId": "9582",
       "shopifyRef": "#10711 - SEC",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110806",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 03:07 pm",
       "destination": "Ace Pharmacy Baringa - BARINGA QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9583",
@@ -63554,12 +63554,12 @@
     {
       "orderId": "9584",
       "shopifyRef": "#10712 - SEC (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110872",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 03:57 pm",
       "destination": "Dispense Direct - ACACIA RIDGE QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9585",
@@ -63844,12 +63844,12 @@
     {
       "orderId": "9614",
       "shopifyRef": "#10730 - SEC",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110871",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 03:54 pm",
       "destination": "Blaxland Day N Night Pharmacy - BLAXLAND NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9615",
@@ -63904,12 +63904,12 @@
     {
       "orderId": "9620",
       "shopifyRef": "#10732 - SEC (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110899",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 04:24 pm",
       "destination": "Florae Dispensary - PARRAMATTA NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9621",
@@ -64324,22 +64324,22 @@
     {
       "orderId": "9662",
       "shopifyRef": "#10751 - SEC (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110908",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 04:43 pm",
       "destination": "Rays Wellness Dispensary - FORTITUDE VALLEY QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9663",
       "shopifyRef": "#10745 - SEC (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110909",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 04:51 pm",
       "destination": "Chemist Warehouse Crestmead - CRESTMEAD QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9666",
@@ -64364,12 +64364,12 @@
     {
       "orderId": "9668",
       "shopifyRef": "INV-10610 - Bodega",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110897",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 04:19 pm",
       "destination": "Ace Pharmacy Warner - WARNER QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9669",
@@ -64494,12 +64494,12 @@
     {
       "orderId": "9681",
       "shopifyRef": "#10765 - SEC",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110896",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 04:05 pm",
       "destination": "Cann Life Dispensary - FITZROY VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9682",
@@ -64654,12 +64654,12 @@
     {
       "orderId": "9697",
       "shopifyRef": "#10776 - SEC",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110904",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 04:31 pm",
       "destination": "Florae Dispensary - PARRAMATTA NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9698",
@@ -64694,12 +64694,12 @@
     {
       "orderId": "9701",
       "shopifyRef": "#10777 - SEC",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110855",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 03:49 pm",
       "destination": "Stanmore Station Pharmacy - STANMORE NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9702",
@@ -64724,12 +64724,12 @@
     {
       "orderId": "9704",
       "shopifyRef": "#10779 - SEC",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110911",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 04:58 pm",
       "destination": "Fencehouse Medical Enterprises Pty Ltd Formerly Jhgh Medical Enterprises - GLEN IRIS VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9705",
@@ -64804,12 +64804,12 @@
     {
       "orderId": "9712",
       "shopifyRef": "#10784 - SEC",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110906",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 04:39 pm",
       "destination": "Cannabloom Specialty Dispensary - PASCOE VALE SOUTH VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9713",
@@ -64826,10 +64826,10 @@
       "shopifyRef": "#10779 - BODEGA",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 05:01 pm",
       "destination": "Fencehouse Medical Enterprises Pty Ltd Formerly Jhgh Medical Enterprises - GLEN IRIS VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9715",
@@ -65236,10 +65236,10 @@
       "shopifyRef": "#10809 - BODEGA",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 05:01 pm",
       "destination": "Fencehouse Medical Enterprises Pty Ltd Formerly Jhgh Medical Enterprises - GLEN IRIS VIC",
-      "status": "Awaiting Pick and Pack"
+      "status": "Dispatched"
     },
     {
       "orderId": "9756",
@@ -65344,12 +65344,12 @@
     {
       "orderId": "9766",
       "shopifyRef": "INV-10747",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110905",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 04:36 pm",
       "destination": "Ace Pharmacy Warner - WARNER QLD",
-      "status": "Awaiting Pick and Pack"
+      "status": "Dispatched"
     },
     {
       "orderId": "9767",
@@ -65514,12 +65514,12 @@
     {
       "orderId": "9783",
       "shopifyRef": "#10796 - SEC - 2",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50110834",
+      "date": "2026-12-17",
+      "dispatched": "17 Dec 2026 03:35 pm",
       "destination": "Keperra Chempro Chemist - KEPERRA QLD",
-      "status": "Awaiting Pick and Pack"
+      "status": "Dispatched"
     },
     {
       "orderId": "9784",
@@ -66266,10 +66266,10 @@
       "shopifyRef": "#10872 - HOWDY",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 09:48 am",
       "destination": "Stanmore Station Pharmacy - STANMORE NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9861",
@@ -66376,10 +66376,10 @@
       "shopifyRef": "#10877 - HOWDY",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 09:51 am",
       "destination": "Folium Dispensary North Strathfield - NORTH STRATHFIELD NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9874",
@@ -66416,20 +66416,20 @@
       "shopifyRef": "#10881 - HOWDY (2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 10:01 am",
       "destination": "Chemist Warehouse Crestmead - CRESTMEAD QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9878",
       "shopifyRef": "#10882 - HOWDY",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 09:58 am",
       "destination": "Chemist Warehouse Morwell - MORWELL VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9879",
@@ -66544,12 +66544,12 @@
     {
       "orderId": "9890",
       "shopifyRef": "#10888 - HOWDY (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50113313",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 10:48 am",
       "destination": "Chemist Warehouse Browns Plains Homemaker Centre - BROWNS PLAINS QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9891",
@@ -66574,12 +66574,12 @@
     {
       "orderId": "9893",
       "shopifyRef": "#10889 - HOWDY (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50113289",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 10:27 am",
       "destination": "Prospect Compounding Pharmacy - WENDOUREE VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9894",
@@ -66626,10 +66626,10 @@
       "shopifyRef": "#10890 - HOWDY (2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 10:50 am",
       "destination": "United Chemists Mount Louisa - MOUNT LOUISA QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9899",
@@ -66664,12 +66664,12 @@
     {
       "orderId": "9902",
       "shopifyRef": "#10892 - HOWDY",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50113324",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 10:58 am",
       "destination": "Torre's Pharmacy - INNISFAIL QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9903",
@@ -66716,10 +66716,10 @@
       "shopifyRef": "#10896 - HOWDY",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 11:36 am",
       "destination": "Nambucca Plaza Pharmacy - NAMBUCCA HEADS NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9908",
@@ -66746,10 +66746,10 @@
       "shopifyRef": "#10897 - HOWDY (2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 11:07 am",
       "destination": "Basgers Pharmacy - NORTH BONDI NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9911",
@@ -66796,20 +66796,20 @@
       "shopifyRef": "#10898 - HOWDY (2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 11:33 am",
       "destination": "Florae Dispensary - PARRAMATTA NSW",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9916",
       "shopifyRef": "#10899 - HOWDY",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50113323",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 10:58 am",
       "destination": "Youngtown Wholelife Pharmacy & Healthfoods - YOUNGTOWN TAS",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9917",
@@ -67364,12 +67364,12 @@
     {
       "orderId": "9972",
       "shopifyRef": "#10927 - (2/2)",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50113325",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 11:06 am",
       "destination": "Rays Wellness | Specialty Wellness & Lifestyle Pharmacy - FORTITUDE VALLEY QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9973",
@@ -67394,12 +67394,12 @@
     {
       "orderId": "9975",
       "shopifyRef": "INV-10872 - Part 2",
-      "carrier": "-",
-      "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "carrier": "StarTrack",
+      "tracking": "7ODZ50113334",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 11:25 am",
       "destination": "Rays Wellness Melbourne | Specialty Wellness & Lifestyle Pharmacy - SOUTH MELBOURNE VIC",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9976",
@@ -67416,10 +67416,10 @@
       "shopifyRef": "#10930 - HOWDY",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 11:30 am",
       "destination": "Luna Dispensary - MOUNT PLEASANT WA",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9978",
@@ -67466,10 +67466,10 @@
       "shopifyRef": "#10933 - HOWDY (2/2)",
       "carrier": "-",
       "tracking": "-",
-      "date": "",
-      "dispatched": "",
+      "date": "2026-12-24",
+      "dispatched": "24 Dec 2026 11:27 am",
       "destination": "Essence Dispensary Khatri - CARINA QLD",
-      "status": "Awaiting Stock"
+      "status": "Dispatched"
     },
     {
       "orderId": "9983",
